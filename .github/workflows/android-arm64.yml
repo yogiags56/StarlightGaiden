@@ -6,7 +6,7 @@ on:
       - work/rgm-001e3-bootstrap
     paths:
       - '.github/workflows/android-arm64.yml'
-      - 'integration/regaiden-recomp/**'
+      - 'integration/regaiden-recomp/**'\n      - 'tests/test_android_rom_import.py'
       - 'StarlightGaiden-Android-Launcher-Icon-Integration.zip'
       - 'tests/test_upstream_integration.py'
   workflow_dispatch:
@@ -39,7 +39,7 @@ jobs:
         run: sdkmanager "ndk;26.2.11394342" "cmake;3.22.1"
       - name: Apply guarded RGM integration
         run: python3 integration/regaiden-recomp/apply_rgm_adapter.py regaiden-recomp
-      - name: Add Android RGM public Downloads export
+      - name: Apply safe Android ROM importer\n        run: python3 integration/regaiden-recomp/apply_android_rom_import.py regaiden-recomp\n      - name: Add Android RGM public Downloads export
         run: python3 integration/regaiden-recomp/apply_android_rgm_export.py regaiden-recomp
       - name: Apply Resident Evil Gaiden launcher icon pack
         run: |
