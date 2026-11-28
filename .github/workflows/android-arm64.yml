@@ -38,7 +38,7 @@ jobs:
       - name: Install pinned Android NDK and CMake
         run: sdkmanager "ndk;26.2.11394342" "cmake;3.22.1"
       - name: Run Android ROM importer fixture tests
-        run: python3 -m unittest tests/test_android_rom_import.py -v
+        run: python3 tests/test_android_rom_import.py -v
       - name: Apply guarded RGM integration
         run: python3 integration/regaiden-recomp/apply_rgm_adapter.py regaiden-recomp
       - name: Apply safe Android ROM importer\n        run: python3 integration/regaiden-recomp/apply_android_rom_import.py regaiden-recomp\n      - name: Add Android RGM public Downloads export
