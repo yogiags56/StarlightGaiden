@@ -30,7 +30,9 @@ Status reflects work actually completed in this repository, not estimates.
 | RGM-001E.21 | Android ARM64 CI Build Verification | Android Gradle build, ARM64 library checks, artifact upload and desktop build passed in CI; physical-device/runtime capture validation pending |
 | RGM-002 | Upstream build and compatibility | Not started |
 | RGM-003 | Gameplay verification | Not started |
-| RGM-004 | Asset pipeline | Not started |
+| RGM-003.1 | Graphics pipeline extension and character asset-selection audit | Source audit complete; manifest/resolver proposed, not implemented |
+| RGM-004 | Android data architecture | Source audit and app-private layout specification complete; implementation pending |
+| RGM-004.1 | Safe ROM import and storage resolver | Planned; not implemented |
 | RGM-005 | Exploration presentation | Not started |
 | RGM-006 | Combat presentation | Not started |
 | RGM-007 | UI and controls | Not started |

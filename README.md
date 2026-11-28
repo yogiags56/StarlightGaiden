@@ -20,7 +20,7 @@ The current technical candidate is [sergiomanzur/regaiden-recomp](https://github
 
 ## Development status
 
-Current work: **RGM-003.1 — Graphics pipeline extension and character asset-selection design audit**
+Current work: **RGM-004 — Android data architecture specification complete; implementation pending**
 
 The offline Snapshot Analyzer compares WRAM, HRAM, IO and OAM snapshot blocks. The conservative Scene State Classifier reports UI-family and dialogue-geometry candidates, while leaving unvalidated scene types and character/speaker identity unresolved. The Graphics Comparator compares upstream RGBA framebuffer, tile sheets and 32×32 tilemap cells. The experimental Room Fingerprint Engine hashes rendered tile patterns and tests circular tilemap offsets to report candidate similarity. Synthetic tests are not game-runtime validation; no real game snapshot dataset or physical-device runtime validation is claimed.
 
@@ -39,6 +39,8 @@ See:
 - [RGM-002.1 port, touch and Android audit](docs/analysis/RGM-002.1-PORT-TOUCH-ANDROID-AUDIT.md)
 - [RGM-003 graphics, sprite and HD asset audit](docs/analysis/RGM-003-GRAPHICS-SPRITE-HD-ASSET-AUDIT.md)
 - [RGM-003.1 graphics pipeline extension audit](docs/analysis/RGM-003.1-GRAPHICS-PIPELINE-EXTENSION-AUDIT.md)
+- [RGM-004 Android data architecture](docs/analysis/RGM-004-ANDROID-DATA-ARCHITECTURE.md)
+- [Asset manifest schema v1](schemas/asset-manifest-v1.schema.json)
 - [Controlled Gameplay Experiments](docs/analysis/RGM-001E.9-CONTROLLED-EXPERIMENTS.md)
 - [Experiment Matrix](docs/analysis/RGM-001E.9-EXPERIMENT-MATRIX.json)
 - [Experiment Plan Generator](tools/rgm_experiment_plan.py)

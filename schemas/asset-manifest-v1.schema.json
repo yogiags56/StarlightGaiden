@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://starlightgaiden.invalid/schemas/asset-manifest-v1.schema.json",
+  "title": "StarlightGaiden Asset Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "pack_id", "pack_version", "source_rom", "assets"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "pack_id": { "type": "string", "minLength": 1, "maxLength": 96, "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+    "pack_version": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "source_rom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["size_bytes", "sha256"],
+      "properties": {
+        "size_bytes": { "type": "integer", "minimum": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["asset_id", "asset_type", "path", "sha256"],
+        "properties": {
+          "asset_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+          "asset_type": { "enum": ["background", "character_portrait", "battle_actor", "effect", "ui", "audio"] },
+          "path": { "type": "string", "minLength": 1, "maxLength": 512, "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$" },
+          "media_type": { "type": "string", "maxLength": 96 },
+          "width": { "type": "integer", "minimum": 1, "maximum": 16384 },
+          "height": { "type": "integer", "minimum": 1, "maximum": 16384 },
+          "character_id": { "type": "string", "maxLength": 96 },
+          "pose_id": { "type": "string", "maxLength": 96 },
+          "animation_id": { "type": "string", "maxLength": 96 },
+          "frame_index": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      }
+    }
+  }
+}
