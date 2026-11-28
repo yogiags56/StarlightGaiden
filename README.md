@@ -1,5 +1,9 @@
 # Resident Evil Gaiden Remastered — StarlightGaiden
 
+<p align="center">
+  <img src="assets/branding/starlightgaiden-logo.svg" alt="StarlightGaiden — Resident Evil Gaiden Remastered" width="820">
+</p>
+
 **StarlightGaiden** is the canonical development repository for Resident Evil Gaiden Remastered.
 
 ## Project direction
@@ -16,7 +20,7 @@ The current technical candidate is [sergiomanzur/regaiden-recomp](https://github
 
 ## Development status
 
-Current work: **RGM-001E.22 — Physical Android smoke test passed for launch, ROM playback and touch controls; real capture validation pending**
+Current work: **RGM-003.1 — Graphics pipeline extension and character asset-selection design audit**
 
 The offline Snapshot Analyzer compares WRAM, HRAM, IO and OAM snapshot blocks. The conservative Scene State Classifier reports UI-family and dialogue-geometry candidates, while leaving unvalidated scene types and character/speaker identity unresolved. The Graphics Comparator compares upstream RGBA framebuffer, tile sheets and 32×32 tilemap cells. The experimental Room Fingerprint Engine hashes rendered tile patterns and tests circular tilemap offsets to report candidate similarity. Synthetic tests are not game-runtime validation; no real game snapshot dataset or physical-device runtime validation is claimed.
 
@@ -31,6 +35,10 @@ See:
 - [Room Fingerprint Tool](tools/rgm_room_fingerprint.py)
 - [Scene State Classifier](tools/rgm_scene_classifier.py)
 - [Scene Classification Specification](tools/SCENE-STATE-CLASSIFICATION.md)
+- [RGM-002 game-core native-hook audit](docs/analysis/RGM-002-GAME-CORE-NATIVE-HOOK-AUDIT.md)
+- [RGM-002.1 port, touch and Android audit](docs/analysis/RGM-002.1-PORT-TOUCH-ANDROID-AUDIT.md)
+- [RGM-003 graphics, sprite and HD asset audit](docs/analysis/RGM-003-GRAPHICS-SPRITE-HD-ASSET-AUDIT.md)
+- [RGM-003.1 graphics pipeline extension audit](docs/analysis/RGM-003.1-GRAPHICS-PIPELINE-EXTENSION-AUDIT.md)
 - [Controlled Gameplay Experiments](docs/analysis/RGM-001E.9-CONTROLLED-EXPERIMENTS.md)
 - [Experiment Matrix](docs/analysis/RGM-001E.9-EXPERIMENT-MATRIX.json)
 - [Experiment Plan Generator](tools/rgm_experiment_plan.py)
