@@ -1,7 +1,7 @@
 # Resident Evil Gaiden Remastered — StarlightGaiden
 
 <p align="center">
-  <img src="assets/branding/starlightgaiden-logo.svg" alt="StarlightGaiden — Resident Evil Gaiden Remastered" width="820">
+  <img src="assets/branding/starlightgaiden-logo.svg" alt="Project Starlight Gaiden" width="100%">
 </p>
 
 **StarlightGaiden** is the canonical development repository for Resident Evil Gaiden Remastered.
