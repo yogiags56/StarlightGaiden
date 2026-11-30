@@ -40,7 +40,7 @@ See:
 - [RGM-003 graphics, sprite and HD asset audit](docs/analysis/RGM-003-GRAPHICS-SPRITE-HD-ASSET-AUDIT.md)
 - [RGM-003.1 graphics pipeline extension audit](docs/analysis/RGM-003.1-GRAPHICS-PIPELINE-EXTENSION-AUDIT.md)
 - [RGM-004 Android data architecture](docs/analysis/RGM-004-ANDROID-DATA-ARCHITECTURE.md)\n- [RGM-004.1 safe Android ROM importer](docs/analysis/RGM-004.1-SAFE-ANDROID-ROM-IMPORTER.md)\n- [RGM-004.2 Android storage resolver audit](docs/analysis/RGM-004.2-ANDROID-STORAGE-RESOLVER-AUDIT.md)
-- [RGM-004.3 Android launch and persistence contract](docs/analysis/RGM-004.3-ANDROID-LAUNCH-PERSISTENCE-CONTRACT.md)
+- [RGM-004.3 Android launch and persistence contract](docs/analysis/RGM-004.3-ANDROID-LAUNCH-PERSISTENCE-CONTRACT.md)\n- [RGM-004.4 Android persistence verification harness](docs/analysis/RGM-004.4-ANDROID-PERSISTENCE-VERIFICATION-HARNESS.md)
 - [Asset manifest schema v1](schemas/asset-manifest-v1.schema.json)
 - [Controlled Gameplay Experiments](docs/analysis/RGM-001E.9-CONTROLLED-EXPERIMENTS.md)
 - [Experiment Matrix](docs/analysis/RGM-001E.9-EXPERIMENT-MATRIX.json)

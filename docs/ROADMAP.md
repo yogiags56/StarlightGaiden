@@ -57,3 +57,5 @@ Status reflects work actually completed in this repository, not estimates.
 4. Collect different-room negative controls with visually similar corridors/walls.
 5. Measure false positives/negatives and calibrate thresholds.
 6. Only then consider a verified room identity layer and scene/character classifiers.
+
+| RGM-004.4 | Android persistence verification harness | Host-side synthetic filesystem contract tests added to CI; physical-device validation pending |\n| RGM-004.5 | Android device persistence smoke test | Planned |
